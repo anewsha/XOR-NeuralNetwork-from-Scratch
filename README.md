@@ -1,3 +1,4 @@
+# XOR Neural Network — Manual, NumPy, and PyTorch
 This repository documents the step-by-step journey of implementing a neural network to solve the classic XOR problem.  
 The same architecture is built three times:
 1. **Manual math (pen & paper)** — forward pass, loss, and backpropagation derived by hand(1 training loop).
